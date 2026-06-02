@@ -46,9 +46,9 @@ I am a 27-year-old IT professional based in Paraíba, Brazil, deeply passionate 
 
 <div align="center">
   <a href="https://github.com/Amelus99">
-    <img src="https://github-readme-stats.vercel.app/api?username=Amelus99&show_icons=true&theme=synthwave&hide_border=true&include_all_commits=true" alt="Samuel's GitHub Stats" width="48%"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=Amelus99&show_icons=true&theme=synthwave&hide_border=true&include_all_commits=true" alt="Samuel's GitHub Stats"/>
   </a>
   <a href="https://github.com/Amelus99">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amelus99&layout=compact&langs_count=6&theme=synthwave&hide_border=true&include_all_commits=true" alt="Samuel's Top Languages" width="48%"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amelus99&layout=compact&langs_count=6&theme=synthwave&hide_border=true&include_all_commits=true" alt="Samuel's Top Languages"/>
   </a>
 </div>
