@@ -20,23 +20,25 @@ I am a 27-year-old IT professional based in Paraíba, Brazil, deeply passionate 
 
 ### 🧰 Tech Stack & Tools
 
+*(Click the icons to visit official websites)*
+
 **DevOps, Cloud & Infrastructure**  
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
+<a href="https://kubernetes.io/" target="_blank">![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)</a>
+<a href="https://www.docker.com/" target="_blank">![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)</a>
+<a href="https://ubuntu.com/" target="_blank">![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)</a>
+<a href="https://www.debian.org/" target="_blank">![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)</a>
+<a href="https://www.raspberrypi.org/" target="_blank">![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)</a>
 
 **Databases & Analytics**  
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
+<a href="https://mariadb.org/" target="_blank">![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)</a>
+<a href="https://redis.io/" target="_blank">![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)</a>
+<a href="https://www.metabase.com/" target="_blank">![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)</a>
 
 **Programming & Environments**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![VSCode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0000ff?style=for-the-badge&logo=windows&logoColor=white)
+<a href="https://www.python.org/" target="_blank">![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)</a>
+<a href="https://code.visualstudio.com/" target="_blank">![VSCode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)</a>
+<a href="https://www.microsoft.com/windows" target="_blank">![Windows](https://img.shields.io/badge/Windows-0000ff?style=for-the-badge&logo=windows&logoColor=white)</a>
 
 ---
 
@@ -44,9 +46,9 @@ I am a 27-year-old IT professional based in Paraíba, Brazil, deeply passionate 
 
 <div align="center">
   <a href="https://github.com/Amelus99">
-    <img src="https://github-readme-stats.vercel.app/api?username=Amelus99&show_icons=true&theme=synthwave&hide_border=true" alt="Samuel's GitHub Stats" width="48%"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=Amelus99&show_icons=true&theme=synthwave&hide_border=true&include_all_commits=true" alt="Samuel's GitHub Stats" width="48%"/>
   </a>
   <a href="https://github.com/Amelus99">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amelus99&layout=compact&langs_count=6&theme=synthwave&hide_border=true" alt="Samuel's Top Languages" width="48%"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amelus99&layout=compact&langs_count=6&theme=synthwave&hide_border=true&include_all_commits=true" alt="Samuel's Top Languages" width="48%"/>
   </a>
 </div>
