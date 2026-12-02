@@ -13,7 +13,7 @@ I am a 27-year-old IT professional based in Paraíba, Brazil, deeply passionate 
   - Degree in **Computer Networks** from IFPB.
   - Degree in **Internet Systems** from Unipê.
 - ☁️ **Cloud, DevOps & Data:** Highly interested in orchestration and infrastructure. In my capstone project (TCC), I architected and deployed a highly available **GLPI** environment orchestrated with **Kubernetes (MicroK8s)** and **Docker**, integrated with **MariaDB** for data management and **Metabase** for advanced analytics and visualization.
-- 🛠️ **Homelab Enthusiast:** I love self-hosting! Currently running a custom setup on a Raspberry Pi (Jellyfin, the *arr stack) and always exploring new hardware architectures.
+- 🛠️ **Homelab Enthusiast:** I love self-hosting! My homelab moved from a Raspberry Pi to **Proxmox** on a bare Dell Latitude board: 11 LXC containers (media, games, cameras, Home Assistant, Immich) tied together by a news-and-control page I built in Python. See [projeto_homelab](https://github.com/Amelus99/projeto_homelab).
 - 📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/samuel-a-5597bb199/)
 
 ---
@@ -27,6 +27,7 @@ I am a 27-year-old IT professional based in Paraíba, Brazil, deeply passionate 
 <a href="https://www.docker.com/" target="_blank">![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)</a>
 <a href="https://ubuntu.com/" target="_blank">![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)</a>
 <a href="https://www.debian.org/" target="_blank">![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)</a>
+<a href="https://www.proxmox.com/" target="_blank">![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)</a>
 <a href="https://www.raspberrypi.org/" target="_blank">![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)</a>
 
 **Databases & Analytics**  
